@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hi, I’m Mrudula Makar<br>3rd Year CSE Student | Aspiring Software Engineer | AI & Cybersecurity Enthusiast<br><br>🚀 Focused on: Building scalable web apps and AI-driven security tools.<br><br>🎓 Academic Profile: 8.5 CGPA | Strong foundation in DSA and Theory of Computation.<br><br>🛠️ Current Projects: Developing AI Aegis (Threat Detection) and AICyberMentor.<br><br>🌐 Goal: Looking for an Internship to solve real-world problems with code.
+👋 Hi, I’m Mrudula Makar<br>3rd Year CSE Student | Aspiring Software Engineer | AI & Cybersecurity Enthusiast<br><br>🚀 Focused on: Building scalable web apps and AI-driven security tools.<br><br>🎓 Academic Profile: 8.67 CGPA | Strong foundation in DSA and Theory of Computation.<br><br>🛠️ Current Projects: Developing AI Aegis (Threat Detection) and AICyberMentor.<br><br>🌐 Goal: Looking for an Internship to solve real-world problems with code.
 
 
 ## 🌐 Socials:
